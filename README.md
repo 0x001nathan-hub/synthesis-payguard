@@ -18,7 +18,8 @@ PayGuard adds on-chain controls:
 ## Deployed contract (Base)
 - Contract: `0x688C0E87bE4d978aEf67362Bdcf145db3611E836`
 - Tx: `0x091d054203ebdfc91c4d5dd7a7eca2711ce144c835cd832fe54e1ad7561e7fb7`
-- Explorer: https://basescan.org/tx/0x091d054203ebdfc91c4d5dd7a7eca2711ce144c835cd832fe54e1ad7561e7fb7
+- Explorer (tx): https://basescan.org/tx/0x091d054203ebdfc91c4d5dd7a7eca2711ce144c835cd832fe54e1ad7561e7fb7
+- ✅ Verified Contract: https://basescan.org/address/0x688C0E87bE4d978aEf67362Bdcf145db3611E836#code
 
 ## Run demo
 ```bash
