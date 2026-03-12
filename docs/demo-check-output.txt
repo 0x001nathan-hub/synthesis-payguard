@@ -1,0 +1,15 @@
+{
+  target: '0x1111111111111111111111111111111111111111',
+  amount: 0.08,
+  now: 1773314696
+} => { ok: true, reason: 'allowed' }
+{
+  target: '0x000000000000000000000000000000000000dead',
+  amount: 1,
+  now: 1773314696
+} => { ok: false, reason: 'target not allowlisted' }
+{
+  target: '0x1111111111111111111111111111111111111111',
+  amount: 1.1,
+  now: 1773314696
+} => { ok: false, reason: 'amount exceeds maxPerTx' }

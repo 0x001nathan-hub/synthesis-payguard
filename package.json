@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "demo": "node scripts/demo.mjs",
-    "check": "node scripts/check-policy.mjs"
+    "check": "node scripts/check-policy.mjs",
+    "test": "node test/policy.test.mjs"
   },
   "dependencies": {
     "ethers": "^6.16.0",

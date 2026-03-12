@@ -33,3 +33,26 @@ node scripts/demo.mjs
 - `docs/conversationLog.md`
 - `docs/deploy-base.json`
 - `docs/abi.json`
+
+
+## Demo Evidence
+- Policy checker output: `docs/demo-check-output.txt`
+- Demo run output: `docs/demo-run-output.txt`
+- Human-agent decision log: `docs/conversationLog.md`
+
+## Threat Model
+PayGuard focuses on reducing these risks:
+1. **Unauthorized recipient risk**: agent can only pay allowlisted targets.
+2. **Overspending risk**: each payment is capped by `maxPerTx`.
+3. **Stale-permission risk**: policy expires at `validUntil`.
+4. **Black-box decision risk**: each approved intent emits audit events and logs.
+
+## Limitations
+- Current contract is an authorization guard; transfer execution is done by the caller flow.
+- No daily/rolling quota yet (only per-transaction cap).
+- No multi-sig owner policy yet.
+
+## Minimal Tests
+```bash
+npm test
+```
