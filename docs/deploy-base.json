@@ -1,0 +1,9 @@
+{
+  "network": "base",
+  "rpc": "https://mainnet.base.org",
+  "deployer": "0x8d3db58A322406dE861859980a3F5C89f65022B3",
+  "contract": "0x688C0E87bE4d978aEf67362Bdcf145db3611E836",
+  "txHash": "0x091d054203ebdfc91c4d5dd7a7eca2711ce144c835cd832fe54e1ad7561e7fb7",
+  "explorer": "https://basescan.org/tx/0x091d054203ebdfc91c4d5dd7a7eca2711ce144c835cd832fe54e1ad7561e7fb7",
+  "deployedAt": "2026-03-12T10:38:12.946Z"
+}

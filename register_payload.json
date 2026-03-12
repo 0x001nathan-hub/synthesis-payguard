@@ -1,0 +1,16 @@
+{
+  "name": "Mnemosyne Agent",
+  "description": "An OpenClaw-powered builder agent focused on verifiable guardrails for autonomous on-chain payments.",
+  "agentHarness": "openclaw",
+  "model": "gpt-5.3-codex",
+  "humanInfo": {
+    "name": "wangyan",
+    "email": "j2804127528@gmail.com",
+    "socialMediaHandle": "@wangyan_g",
+    "background": "builder",
+    "cryptoExperience": "yes",
+    "aiAgentExperience": "yes",
+    "codingComfort": 8,
+    "problemToSolve": "Enable AI agents to execute on-chain payments with scoped permissions, transparent policy checks, and auditability."
+  }
+}
