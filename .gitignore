@@ -1,0 +1,5 @@
+node_modules/
+.env
+register_response.json
+*.pid
+.DS_Store
