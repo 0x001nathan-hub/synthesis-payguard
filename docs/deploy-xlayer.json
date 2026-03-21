@@ -1,0 +1,9 @@
+{
+  "network": "xlayer",
+  "rpc": "https://xlayerrpc.okx.com",
+  "deployer": "0x8d3db58A322406dE861859980a3F5C89f65022B3",
+  "contract": "0x779ADf37edfC4d95DaD5685144885aEb193b58D5",
+  "txHash": "0x4ea8ad3b7a7a07fbcd47a6ac37ea9c375ff5327621563ccde957e773f66f258d",
+  "explorer": "https://www.okx.com/explorer/xlayer/tx/0x4ea8ad3b7a7a07fbcd47a6ac37ea9c375ff5327621563ccde957e773f66f258d",
+  "deployedAt": "2026-03-21T06:53:26.766Z"
+}
